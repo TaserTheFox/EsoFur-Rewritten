@@ -1,2 +1,4 @@
-# EsoFur-Rewritten
+# EsoFur Rewritten
 Esofur interpreter written in python
+
+Hello! I'm Taser, and this is an implementation of [Esofur](https://esolangs.org/wiki/EsoFur), an esoteric programming language I created! If you have been around for a while, you might of seen my [first project](https://github.com/TaserTheFox/EsoFur-Interpreter) but that was kind of shittly written, so here is a complete rewrite! You are free to fork/modify this project, under the condition that you credit me (Taser The Fox), and link back to this original repo, as stated in the license. I will also accept PRs, just that you also agree to (re)license it under the same license under this repository.
